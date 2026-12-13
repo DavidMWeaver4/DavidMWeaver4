@@ -11,7 +11,7 @@ A 55-route REST API for workout tracking on PostgreSQL.
 - 81% statement coverage on the HTTP layer; CI runs `-race`, staticcheck, gosec, and govulncheck
 - Non-root, read-only container that drops all capabilities
 
-### [Davids_Redis_Clone](https://github.com/DavidMWeaver4/Davids_Redis_Clone)
+### [go-redis-clone](https://github.com/DavidMWeaver4/go-redis-clone)
 A Redis-compatible server written from scratch.
 - RESP protocol over TCP; thread-safe store behind `sync.RWMutex`
 - AOF persistence with replay, crash-recovery truncation, background rewrite, and configurable fsync
