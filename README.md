@@ -22,4 +22,4 @@ A Redis-compatible server written from scratch.
 Go · PostgreSQL · sqlc · Goose · Docker · GitHub Actions · Linux
 
 ## Contact
-[API reference](https://davidmweaver4.github.io/ironlog-api/) · [LinkedIn](https://www.linkedin.com/in/dmweaver4/)  · dmweaver4@gmail.com
+[API reference](https://davidmweaver4.github.io/ironlog-api/) · [LinkedIn](https://www.linkedin.com/in/dmweaver4/) · dmweaver4@gmail.com
